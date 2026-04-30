@@ -1,0 +1,164 @@
+[
+    {
+        "id": 1,
+        "name": "Pijama Alana Winnie Pooh short",
+        "price": 75000,
+        "image": "https://images.unsplash.com/photo-1695509038649-e10cd23051cb?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "quantity": 1,
+        "category": "PIJAMAS ESTAMPADAS",
+        "type": "short"
+    },
+    {
+        "id": 2,
+        "name": "Pijama Alana Amore Pantalón",
+        "price": 85000,
+        "image": "https://images.unsplash.com/photo-1738928803081-fd7589159285?q=80&w=675&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "quantity": 1,
+        "category": "PIJAMAS ESTAMPADAS",
+        "type": "pantalon"
+    },
+    {
+        "id": 3,
+        "name": "Pijama Alana Osito Short",
+        "price": 75000,
+        "image": "https://images.unsplash.com/flagged/photo-1559048877-58258aa2c0f1?q=80&w=685&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "quantity": 1,
+        "category": "PIJAMAS ESTAMPADAS",
+        "type": "short"
+    },
+    {
+        "id": 4,
+        "name": "Pijama Alana Animal Print Rosa Pantalón",
+        "price": 85000,
+        "image": "https://images.unsplash.com/photo-1571945153237-4929e783af4a?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "quantity": 1,
+        "category": "PIJAMAS ESTAMPADAS",
+        "type": "pantalon"
+    },
+    {
+        "id": 5,
+        "name": "Pijama Alana Ositas Short",
+        "price": 75000,
+        "image": "https://images.unsplash.com/photo-1583496661160-fb5888271991?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "quantity": 1,
+        "category": "PIJAMAS ESTAMPADAS",
+        "type": "short"
+    },
+    {
+        "id": 6,
+        "name": "Pijama Alana Mickey Mouse Pantalón",
+        "price": 85000,
+        "image": "https://images.unsplash.com/photo-1617137968427-85924c600a01?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "quantity": 1,
+        "category": "PIJAMAS ESTAMPADAS",
+        "type": "pantalon"
+    },
+    {
+        "id": 7,
+        "name": "Pijama Alana Cereza Short",
+        "price": 75000,
+        "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "quantity": 1,
+        "category": "PIJAMAS ESTAMPADAS",
+        "type": "short"
+    },
+    {
+        "id": 8,
+        "name": "Pijama Alana Animal Print Negro Pantalón",
+        "price": 85000,
+        "image": "https://images.unsplash.com/photo-1601925260368-ae2f83d12e3a?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "quantity": 1,
+        "category": "PIJAMAS ESTAMPADAS",
+        "type": "pantalon"
+    },
+    {
+        "id": 9,
+        "name": "Pijama Alana Lila Pantalón",
+        "price": 80000,
+        "image": "https://images.unsplash.com/photo-1617137968427-85924c600a01?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "quantity": 1,
+        "category": "PIJAMAS UNICOLOR",
+        "type": "pantalon"
+    },
+    {
+        "id": 10,
+        "name": "Pijama Alana Pistacho Short",
+        "price": 70000,
+        "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "quantity": 1,
+        "category": "PIJAMAS UNICOLOR",
+        "type": "short"
+    },
+    {
+        "id": 11,
+        "name": "Pijama Alana Beige Pantalón",
+        "price": 80000,
+        "image": "https://images.unsplash.com/photo-1601925260368-ae2f83d12e3a?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "quantity": 1,
+        "category": "PIJAMAS UNICOLOR",
+        "type": "pantalon"
+    },
+    {
+        "id": 12,
+        "name": "Pijama Alana Vino Tinto Short",
+        "price": 75000,
+        "image": "https://images.unsplash.com/photo-1695509038649-e10cd23051cb?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "quantity": 1,
+        "category": "PIJAMAS UNICOLOR",
+        "type": "short"
+    },
+    {
+        "id": 13,
+        "name": "Pijama Alana Negra Pantalón",
+        "price": 80000,
+        "image": "https://images.unsplash.com/photo-1738928803081-fd7589159285?q=80&w=675&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "quantity": 1,
+        "category": "PIJAMAS UNICOLOR",
+        "type": "pantalon"
+    },
+    {
+        "id": 14,
+        "name": "Pijama Alana Beige Short",
+        "price": 70000,
+        "image": "https://images.unsplash.com/flagged/photo-1559048877-58258aa2c0f1?q=80&w=685&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "quantity": 1,
+        "category": "PIJAMAS UNICOLOR",
+        "type": "short"
+    },
+    {
+        "id": 15,
+        "name": "Pijama Alana Rosa Pantalón",
+        "price": 80000,
+        "image": "https://images.unsplash.com/photo-1571945153237-4929e783af4a?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "quantity": 1,
+        "category": "PIJAMAS UNICOLOR",
+        "type": "pantalon"
+    },
+    {
+        "id": 16,
+        "name": "Pijama Alana Negra Short",
+        "price": 70000,
+        "image": "https://images.unsplash.com/photo-1583496661160-fb5888271991?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "quantity": 1,
+        "category": "PIJAMAS UNICOLOR",
+        "type": "short"
+    },
+    {
+        "id": 17,
+        "name": "Alana Clásica Navideña Pantalón",
+        "price": 85000,
+        "image": "https://images.unsplash.com/photo-1617137968427-85924c600a01?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "quantity": 1,
+        "category": "COLECCIÓN NAVIDAD",
+        "type": "pantalon"
+    },
+    {
+        "id": 18,
+        "name": "Alana Clásica Navideña Short",
+        "price": 75000,
+        "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "quantity": 1,
+        "category": "COLECCIÓN NAVIDAD",
+        "type": "short"
+    }
+]

@@ -1,0 +1,103 @@
+.contact-page {
+    min-height: calc(100vh - 200px);
+    padding: 60px 20px;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-content {
+    max-width: 800px;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.contact-slogan {
+    color: #ff6b9d;
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.contact-title {
+    font-size: 42px;
+    color: #333;
+    margin: 20px 0;
+    font-weight: 700;
+}
+
+.contact-description {
+    color: #555;
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 10px 0;
+}
+
+.contact-instruction {
+    color: #333;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 20px 0;
+}
+
+.whatsapp-image-link {
+    display: inline-block;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+    margin-top: 20px;
+}
+
+.whatsapp-image-link:hover {
+    transform: scale(1.05);
+}
+
+.whatsapp-image-container {
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 10px 30px rgba(37, 211, 102, 0.3);
+    transition: box-shadow 0.3s ease;
+}
+
+.whatsapp-image-link:hover .whatsapp-image-container {
+    box-shadow: 0 15px 40px rgba(37, 211, 102, 0.4);
+}
+
+@media (max-width: 768px) {
+    .contact-page {
+        padding: 40px 20px;
+    }
+
+    .contact-title {
+        font-size: 32px;
+    }
+
+    .contact-description {
+        font-size: 16px;
+    }
+
+    .contact-instruction {
+        font-size: 18px;
+    }
+
+    .whatsapp-image-container {
+        width: 160px;
+        height: 160px;
+    }
+
+    .whatsapp-image-container svg {
+        width: 100px;
+        height: 100px;
+    }
+}
+

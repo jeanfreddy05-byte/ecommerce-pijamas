@@ -1,0 +1,126 @@
+.home-content {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    color: #333;
+    margin: 60px 0 40px 0;
+    font-weight: bold;
+}
+
+.categories-section {
+    padding: 40px 20px;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.featured-products {
+    padding: 40px 20px;
+    background: #fafafa;
+}
+
+.mayorista-section {
+    padding: 60px 20px;
+    margin: 60px 0;
+}
+
+.mayorista-banner {
+    background: linear-gradient(135deg, #ff6b9d 0%, #ff8fab 100%);
+    padding: 60px 40px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(255, 107, 157, 0.3);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.mayorista-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.mayorista-content h2 {
+    color: white;
+    font-size: 42px;
+    margin: 0 0 15px 0;
+    font-weight: bold;
+    text-align: center;
+}
+
+.mayorista-content > p {
+    color: white;
+    font-size: 22px;
+    margin: 0 0 20px 0;
+    font-weight: 600;
+    text-align: center;
+}
+
+.mayorista-description {
+    color: white;
+    font-size: 18px;
+    margin: 0 auto 35px auto;
+    line-height: 1.6;
+    max-width: 800px;
+    text-align: center;
+    width: 100%;
+}
+
+.mayorista-btn {
+    display: inline-block;
+    background: white;
+    color: #ff6b9d;
+    padding: 18px 50px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.mayorista-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 24px;
+        margin: 40px 0 30px 0;
+    }
+    
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .mayorista-banner {
+        padding: 40px 25px;
+    }
+    
+    .mayorista-content h2 {
+        font-size: 32px;
+    }
+    
+    .mayorista-content > p {
+        font-size: 18px;
+    }
+    
+    .mayorista-description {
+        font-size: 16px;
+    }
+    
+    .mayorista-btn {
+        padding: 15px 35px;
+        font-size: 16px;
+    }
+}
+
